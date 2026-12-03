@@ -20,6 +20,37 @@
         "name": "keywords",
         "multi": true,
         "label": "Keywords"
+      },
+      {
+        "component": "reference",
+        "valueType": "string",
+        "name": "image",
+        "label": "Thumbnail",
+        "multi": false
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "imageAlt",
+        "label": "Thumbnail Alt Text"
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "category",
+        "label": "Category"
+      },
+      {
+        "component": "date-time",
+        "valueType": "date",
+        "name": "publish-date",
+        "label": "Publish Date"
+      },
+      {
+        "component": "date-time",
+        "valueType": "date",
+        "name": "modified-date",
+        "label": "Modified Date"
       }
     ]
   },
