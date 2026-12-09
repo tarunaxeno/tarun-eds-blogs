@@ -1,6 +1,5 @@
 import { createOptimizedPicture } from '../../scripts/aem.js';
 
-const DEFAULT_SOURCE = '/blog/query-index.json';
 const BLOG_PREFIX = '/blog/';
 
 const SORTS = [
@@ -19,16 +18,16 @@ let instanceCount = 0;
  */
 function readSource(block) {
   const cell = block.querySelector(':scope > div > div');
-  if (!cell) return DEFAULT_SOURCE;
+  if (!cell) return '';
   const link = cell.querySelector('a[href]');
   const raw = (link ? link.getAttribute('href') : cell.textContent).trim();
-  if (!raw) return DEFAULT_SOURCE;
+  if (!raw) return '';
   try {
     const url = new URL(raw, window.location.href);
-    if (url.origin !== window.location.origin) return DEFAULT_SOURCE;
+    if (url.origin !== window.location.origin) return '';
     return `${url.pathname}${url.search}`;
   } catch (e) {
-    return DEFAULT_SOURCE;
+    return '';
   }
 }
 
@@ -280,6 +279,12 @@ export default async function decorate(block) {
   const source = readSource(block);
 
   block.replaceChildren();
+
+  if (!source) {
+    showMessage(block, 'Please add a source index path for this blog list.');
+    return;
+  }
+
   block.setAttribute('aria-busy', 'true');
 
   let rows = [];

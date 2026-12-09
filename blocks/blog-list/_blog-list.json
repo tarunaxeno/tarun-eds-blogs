@@ -10,7 +10,7 @@
             "template": {
               "name": "Blog List",
               "model": "blog-list",
-              "source": "/blog/query-index.json"
+              "source": ""
             }
           }
         }
@@ -25,9 +25,8 @@
           "component": "text",
           "valueType": "string",
           "name": "source",
-          "value": "/blog/query-index.json",
           "label": "Source Index Path",
-          "description": "Path to the query index JSON that lists the blog pages (default /blog/query-index.json)"
+          "description": "Path to the query index JSON that lists the blog pages"
         }
       ]
     }

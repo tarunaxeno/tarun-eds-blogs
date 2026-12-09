@@ -3,7 +3,7 @@
   "baseBlock": "custom",
   "canonicalModel": "blog-list",
   "visualCharacteristics": "Responsive card grid (1/2/3 columns) of blog category pages with image, category label, title, description, date and tag chips, preceded by a toolbar with search, tag filter and sort controls and a live result count.",
-  "contentPattern": "Dynamic block. One optional row with a single cell holding the source query index path (default /blog/query-index.json). Cards are generated from the index entries under /blog/.",
+  "contentPattern": "Dynamic block. One row with a single cell holding the source query index path. Cards are generated from the index entries under /blog/.",
   "options": [],
   "memberVariantIds": [],
   "usage": "Place on the Blog landing page to list every page created under /blog/ with search, tag filtering and sorting.",
